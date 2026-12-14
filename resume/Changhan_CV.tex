@@ -41,7 +41,7 @@
 \begin{document}
 
 % ======================= Header =======================================
-{\huge\bfseries Chang-Han Chen}\hfill{\small\color{gray}Last update: November 2026}
+{\huge\bfseries Chang-Han Chen}\hfill{\small\color{gray}Last update: December 2026}
 
 \vspace{4pt}
 {\color{rule}\hrule height 1pt}
@@ -78,10 +78,10 @@ also interested in data efficiency, scaling laws, and subliminal effects.
 % ======================= Selected ML Projects =========================
 \section{Machine Learning Projects}
 \begin{itemize}
-  \item \entry{\href{https://chang-han-chen.github.io/science-adaptive-sampling/}{\textcolor{hl}{How to think about compute-optimal adaptive sampling?}}}{Nov. 2026}\\
-        Formalizes adaptive sampling as stochastic programming under an inference + training compute budget.
-        On Qwen3-8B: 17\% lower gradient variance than GRPO at equal compute; +6.4 points held-out accuracy
-        at equal training compute.
+  \item \entry{\href{https://chang-han-chen.github.io/publications/DUST.pdf}{\textcolor{hl}{DUST: \normalfont Dynamic retries and Unbiased Subsampling under a Total compute budget}}}{Dec. 2026}\\
+        Asynchronous RL that splits one compute budget between sampling and training: retries prompts by prior
+        success rate and subsamples responses without bias, via a measured $p(1-p)\bar{T}$ variance law. On
+        DeepScaleR (two seeds): +1.76 and +0.78 points held-out accuracy over GRPO at matched compute.
   \item \entry{\href{https://subliminal-watermarks.github.io}{\textcolor{black}{Subliminal watermarks: robust distillation detection}}\ \normalfont(with S.\ Min et al.)}{Nov. 2026}\\
         Proposed simple methods that break popular watermark detections such as SynthID. Introduced SubWM,
         a novel watermark detection method, robust against our attacks, and generalizes out-of-domain.
